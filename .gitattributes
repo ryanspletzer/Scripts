@@ -1,0 +1,18 @@
+# --- Line endings -----------------------------------------------------------
+# Normalize every text file to LF in the repo and in the working tree.
+* text=auto eol=lf
+
+# Windows command scripts break without CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# --- Better hunk headers in diffs --------------------------------------------
+# Built-in git diff drivers only (there is none for PowerShell or TypeScript).
+*.md   diff=markdown
+*.py   diff=python
+*.sh   diff=bash
+*.bash diff=bash
+*.rb   diff=ruby
+*.css  diff=css
+*.html diff=html
+
